@@ -1,7 +1,8 @@
 # ⬡ Security News Intelligence System
 
-> Daily cybersecurity news digest — filtered by your interests, analyzed by AI, published to GitHub Pages automatically.
+ Daily cybersecurity news digest — filtered by your interests, analyzed by AI, published to GitHub Pages automatically.
 
+Access the webpage at: https://maksokami.github.io/DailyOwned/
 
 ---
 
